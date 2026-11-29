@@ -28,8 +28,6 @@ A guide to my public repositories, grouped by what you can explore or run. Each 
 | --- | --- | --- |
 | [Local Estimates Lighting](https://github.com/andreystashev/local-estimates-lighting) | Illumination experiments, numerical comparisons, denoising, and a thesis report. | Master's thesis prototypes in Python, C++, and MATLAB. Numerical models and rendering backends have separate assumptions and dependencies. |
 | [Big Data Applied Problems](https://github.com/andreystashev/big-data-applied-problems) | Boyer–Moore string search in Scala. | MISIS algorithm coursework. |
-| [Data Storage Systems](https://github.com/andreystashev/data-storage-systems) | Data-platform design report and Kubernetes examples. | MISIS architecture coursework; example manifests do not constitute a complete deployable application. |
-| [Databases and SQL](https://github.com/andreystashev/databases-and-sql) | A relational database project, report, sample data, and PostgreSQL dump. | MISIS coursework; follow the repository's restore instructions and distinguish the dump from historical SQL notes. |
 
 ## Games and VR releases
 
