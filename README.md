@@ -6,14 +6,16 @@ Software developer focused on **C++/Qt, device communication, and Python tools**
 
 | Project | Engineering focus | Start here |
 | --- | --- | --- |
+| [Blood Money VR](https://github.com/andreystashev/hitman-blood-money-vr) | VR rendering, tracked hands, physical reloads, and compatibility across PC editions. | [Source and downloads](https://github.com/andreystashev/hitman-blood-money-vr) |
+| [Kane & Lynch VR](https://github.com/andreystashev/kane-lynch-vr) | A first-person VR adaptation of Dead Men with physical reloads and a wrist-mounted interface. | [Source and downloads](https://github.com/andreystashev/kane-lynch-vr) |
 | [Device Control Hub](https://github.com/andreystashev/device-control-hub) | C++/Qt integration prototype: TCP/UDP/UART telemetry, charts, maps, recording, and playback. | [Overview and build instructions](https://github.com/andreystashev/device-control-hub#readme) |
-| [Scenario Runner](https://github.com/andreystashev/scenario-runner) | Python workflow dashboard with process tracking, reusable commands, and local or Docker execution. | [Usage guide](https://github.com/andreystashev/scenario-runner/blob/main/docs/usage.md) |
 | [Sensor Data Manager](https://github.com/andreystashev/sensor-data-manager) | FastAPI/React application for S3/MinIO datasets, Parquet trimming, and metadata recovery. | [Setup and demo](https://github.com/andreystashev/sensor-data-manager#readme) |
 | [Local Estimates Lighting](https://github.com/andreystashev/local-estimates-lighting) | Master's thesis: illumination experiments, numerical comparisons, and image denoising in Python, C++, and MATLAB. | [Research scope and experiments](https://github.com/andreystashev/local-estimates-lighting#readme) |
+| [Scenario Runner](https://github.com/andreystashev/scenario-runner) | Python workflow dashboard with process tracking, reusable commands, and local or Docker execution. | [Usage guide](https://github.com/andreystashev/scenario-runner/blob/main/docs/usage.md) |
 
-## Released experiments
+## More VR projects
 
-[Hitman: Blood Money VR](https://github.com/andreystashev/hitman-blood-money-vr-showcase) is an experimental community VR adaptation with public [installers](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases), setup guides, controls, and known issues. The showcase contains releases and user documentation; implementation source is not public. It requires the original game.
+Public downloads and documentation are available for [Hitman: Contracts VR](https://github.com/andreystashev/hitman-contracts-vr-showcase), [Hitman 2: Silent Assassin VR](https://github.com/andreystashev/hitman-2-silent-assassin-vr-showcase), and [Kane & Lynch 2 VR](https://github.com/andreystashev/kane-lynch2-vr-showcase).
 
 The **[project guide](PROJECTS.md)** covers the other VR releases, smaller device tools, backend services, and coursework, with each repository's scope and entry points.
 
